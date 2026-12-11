@@ -32,7 +32,7 @@
     "@google-cloud/bigquery": "^8.1.1",
     "@libsql/client": "^0.14.0",
     "@planetscale/database": "^1.0.0",
-    "mongodb": "^6.0.0",
+    "mongodb": "^7.9.0",
     "mysql2": "^3.0.0",
     "pg": "^8.0.0"
   },
